@@ -149,7 +149,7 @@ export class BaseLayout extends LitElement {
     return css`
       hui-view-header {
         display: block;
-        padding: 4px 8px 8px;
+        padding: 12px 8px 4px 8px;
       }
       hui-view-badges {
         display: block;
